@@ -1,0 +1,9 @@
+{
+  "name": "food-delivery-app",
+  "version": "1.0.0",
+  "description": "Local food delivery app with a SQLite database.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
